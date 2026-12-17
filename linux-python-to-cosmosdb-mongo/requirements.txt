@@ -6,5 +6,5 @@ idna==3.21
 requests==2.34.2
 six==1.17.0
 urllib3==2.8.0
-virtualenv==21.15.14
+virtualenv==21.18.0
 virtualenv-clone==0.5.7
